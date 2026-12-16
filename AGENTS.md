@@ -18,7 +18,7 @@ Changes only to `showcase/` or the root `README.md` don't need a new version.
 
 Keep `skills/` to Markdown, JSON, the licence and the PNG icon. The directory refuses scripts and programs from organisations it hasn't verified, so a check that needs a command goes into a skill as instructions instead. `claude plugin validate ./skills` runs the local checks.
 
-Give files in `skills/` names other than `CLAUDE.md`, `CLAUDE.local.md` or `AGENTS.md` (in any mix of upper and lower case), and leave out `.claude/rules`, `.claude/skills`, `.claude/commands` and `.claude/agents` folders. The directory refuses all of these: that's why version 1.1.0 was turned down for `references/claude.md`, now `running-in-claude.md`.
+In `skills/`, give files names other than `CLAUDE.md`, `CLAUDE.local.md` or `AGENTS.md` (in any mix of upper and lower case), and leave out `.claude/rules`, `.claude/skills`, `.claude/commands` and `.claude/agents` folders. The directory refuses all of these: that's why version 1.1.0 was turned down for `references/claude.md`, now `running-in-claude.md`.
 
 ## Showcase
 
@@ -27,4 +27,4 @@ Give files in `skills/` names other than `CLAUDE.md`, `CLAUDE.local.md` or `AGEN
 
 ## When the directory listing goes live
 
-The README and the showcase's "Let's get you started" section (`showcase/index.html`) each have a commented-out callout for installing from Claude's directory. Uncomment both and replace `DIRECTORY_LINK` with the listing's public link (**Copy public link** at claude.ai/directory/manage).
+Search the repo for `DIRECTORY_LINK` and follow the comment at each match.
