@@ -61,5 +61,19 @@
       "peek": "shots/jun-park-full.webp"
     }
   ],
-  "community": []
+  "community": [
+    {
+      "name": "Sophia Zorita",
+      "role": "Interior designer",
+      "purpose": "Getting contracting work",
+      "url": "https://www.sophiazorita.com/",
+      "scheme": "dark",
+      "features": [
+        "Services and prices",
+        "Photos",
+        "A custom domain"
+      ],
+      "shot": "shots/sophia-zorita.jpg"
+    }
+  ]
 }
